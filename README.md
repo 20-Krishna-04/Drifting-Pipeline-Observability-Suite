@@ -11,11 +11,12 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0%2B-D71F00)](https://www.sqlalchemy.org/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+
 
 <br />
 
-![Dashboard Preview](./docs/dashboard-preview.png)
+<img width="1895" height="893" alt="Screenshot 2026-12-30 190550" src="https://github.com/user-attachments/assets/2522373e-2b52-437c-9f71-e65d6e25ed86" />
+
 
 </div>
 
@@ -248,6 +249,3 @@ k6 run tests/load_test.js -e BASE_URL=http://localhost:8000 -e PIPELINE_ID=1
 
 ---
 
-## License
-
-This project is licensed under the **MIT License**.
